@@ -1,17 +1,48 @@
-# rope_rush
+# 🪢 Rope Rush
 
-A new Flutter project.
+Rope Rush is a simple tap-based tug-of-war game built using Flutter and Dart.
 
-## Getting Started
+## 🎮 About the Game
 
-This project is a starting point for a Flutter application.
+The goal is simple — pull the rope and reach 10 pulls before your opponent.
 
-A few resources to get you started if this is your first Flutter project:
+Tap the **"TAP TO PULL!"** button to pull the rope towards your side.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🕹️ How to Play
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Start the game.
+2. Tap the **TAP TO PULL!** button.
+3. Each tap increases your pull count.
+4. Reach **10 pulls** to win.
+5. Use **PLAY AGAIN** to restart the game.
+
+## ✨ Features
+
+- Simple tap-based gameplay
+- Rope movement animation
+- Player and opponent score
+- Win/Lose screen
+- Play Again option
+- Mobile-friendly UI
+
+## 🛠️ Tech Stack
+
+- **Flutter**
+- **Dart**
+
+## 📱 Platform
+
+- Android
+
+## 📂 Project Structure
+
+```text
+rope-rush/
+├── android/
+├── assets/
+├── ios/
+├── lib/
+│   └── main.dart
+├── test/
+├── pubspec.yaml
+└── README.md
