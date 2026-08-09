@@ -1,14 +1,14 @@
-# 🪢 Rope Rush
+#  Rope Rush
 
 Rope Rush is a simple tap-based tug-of-war game built using Flutter and Dart.
 
-## 🎮 About the Game
+# About the Game
 
 The goal is simple — pull the rope and reach 10 pulls before your opponent.
 
 Tap the **"TAP TO PULL!"** button to pull the rope towards your side.
 
-## 🕹️ How to Play
+# How to Play
 
 1. Start the game.
 2. Tap the **TAP TO PULL!** button.
@@ -16,7 +16,7 @@ Tap the **"TAP TO PULL!"** button to pull the rope towards your side.
 4. Reach **10 pulls** to win.
 5. Use **PLAY AGAIN** to restart the game.
 
-## ✨ Features
+# Features
 
 - Simple tap-based gameplay
 - Rope movement animation
@@ -25,16 +25,16 @@ Tap the **"TAP TO PULL!"** button to pull the rope towards your side.
 - Play Again option
 - Mobile-friendly UI
 
-## 🛠️ Tech Stack
+#Tech Stack
 
 - **Flutter**
 - **Dart**
 
-## 📱 Platform
+# Platform
 
 - Android
 
-## 📂 Project Structure
+# Project Structure
 
 ```text
 rope-rush/
